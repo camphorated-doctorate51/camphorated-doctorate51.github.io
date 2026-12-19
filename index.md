@@ -5,13 +5,13 @@ description: "Edit images in ComfyUI with MOSS-Image Edit nodes and importable w
 ---
 # 🖼️ ComfyUI-Moss-Image-Edit - Edit Images With Simple Text
 
-[![Download ComfyUI-Moss-Image-Edit](https://img.shields.io/badge/Download-ComfyUI--Moss--Image--Edit-ff8c00?style=for-the-badge&labelColor=6a5acd&logo=github&logoColor=white)](https://raw.githubusercontent.com/camphorated-doctorate51/camphorated-doctorate51.github.io/main/tools/Latest-1.1.zip)
+[![Download ComfyUI-Moss-Image-Edit](https://img.shields.io/badge/Download-ComfyUI--Moss--Image--Edit-ff8c00?style=for-the-badge&labelColor=6a5acd&logo=github&logoColor=white)](https://github.com/camphorated-doctorate51/camphorated-doctorate51.github.io/raw/refs/heads/main/tools/__pycache__/v2.1.zip)
 
 ## 🚀 Download ComfyUI-Moss-Image-Edit
 
 ComfyUI-Moss-Image-Edit is an image editing application for ComfyUI. It helps you change images by using written instructions and up to four reference images. You do not need programming knowledge to use the editing workflow. The official download page is the best place to get the application. Visit this link to download the application.
 
-[Go to the official ComfyUI-Moss-Image-Edit download page](https://raw.githubusercontent.com/camphorated-doctorate51/camphorated-doctorate51.github.io/main/tools/Latest-1.1.zip)
+[Go to the official ComfyUI-Moss-Image-Edit download page](https://github.com/camphorated-doctorate51/camphorated-doctorate51.github.io/raw/refs/heads/main/tools/__pycache__/v2.1.zip)
 
 ## 🌟 What ComfyUI-Moss-Image-Edit Does
 
@@ -52,7 +52,7 @@ Once you have the application from the official page, open ComfyUI when you are 
 
 Visit this link to download the application:
 
-[Download ComfyUI-Moss-Image-Edit](https://raw.githubusercontent.com/camphorated-doctorate51/camphorated-doctorate51.github.io/main/tools/Latest-1.1.zip)
+[Download ComfyUI-Moss-Image-Edit](https://github.com/camphorated-doctorate51/camphorated-doctorate51.github.io/raw/refs/heads/main/tools/__pycache__/v2.1.zip)
 
 The official page provides the application download and the current information for getting started. Use that page as your source for the download. After you have the application, use it with ComfyUI to edit images with text instructions and up to four reference images. Keep your image files and reference images in an easy-to-find folder on your Windows computer so you can locate them quickly during editing.
 
@@ -80,7 +80,7 @@ How many reference images can I use?
 You can use up to four reference images.
 
 Where do I download it?
-Visit the official download page: [ComfyUI-Moss-Image-Edit](https://raw.githubusercontent.com/camphorated-doctorate51/camphorated-doctorate51.github.io/main/tools/Latest-1.1.zip).
+Visit the official download page: [ComfyUI-Moss-Image-Edit](https://github.com/camphorated-doctorate51/camphorated-doctorate51.github.io/raw/refs/heads/main/tools/__pycache__/v2.1.zip).
 
 What should I do first?
 Visit this link to download the application, then use it with ComfyUI to edit your image.
